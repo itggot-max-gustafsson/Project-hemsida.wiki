@@ -1,3 +1,16 @@
+# Utvecklingsdagbok 2018 02 02
+
+## vad har jag gjort
+navigationsmenu skapad
+
+## vad har jag lärt mig / var svårt
+javascript var nytt för mig, det var också svårt att bestämma vad det var dags att skriva på näst.
+
+## vad ska jag göra nästa gång
+börja skapa andra sidor, börja styla.
+
+
+
 # Utvecklingsdagbok 2018 01 26 
 
 ## vad har jag gjort
