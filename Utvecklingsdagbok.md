@@ -1,3 +1,14 @@
+# Utvecklingsdagbok 2018 02 09
+
+## vad har jag gjort
+navigationsmeny krånglad med, mycket lite framsteg.
+
+## vad har jag lärt mig / var svårt
+fullständig codeblock.
+
+## vad ska jag göra nästa gång
+fortsätt krångla med navigationsmeny
+
 # Utvecklingsdagbok 2018 02 02
 
 ## vad har jag gjort
