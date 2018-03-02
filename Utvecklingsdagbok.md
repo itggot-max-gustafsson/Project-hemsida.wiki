@@ -1,3 +1,14 @@
+# Utvecklingsdagbok 2018 03 02
+
+## vad har jag gjort
+redesign
+
+## vad har jag lärt mig / var svårt
+inget/allt
+
+## vad ska jag göra nästa gång
+ingen nästa gång, kommer arbeta hemma
+
 # Utvecklingsdagbok 2018 02 09
 
 ## vad har jag gjort
