@@ -1,6 +1,7 @@
 # utvecklingsdagbok 2018 03 16
 ## vad har jag gjort
-Sidan fungerar nu på alla skärmstorlekar, men det ser inte perfekt up på dator, mycket tomt
+Sidan fungerar nu på alla skärmstorlekar, men det ser inte perfekt up på dator, mycket tomt.
+Har även fått sidan att fungera med stasis gemen. 
 ## vad har jag lärt mig
 Repetition i mefia queries, hade till större delen glömt syntaxen som jag behövde.
 ## vad skall jag göra nästa gång
