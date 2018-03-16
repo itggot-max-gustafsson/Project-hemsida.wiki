@@ -1,3 +1,11 @@
+# utvecklingsdagbok 2018 03 16
+## vad har jag gjort
+Sidan fungerar nu på alla skärmstorlekar, men det ser inte perfekt up på dator, mycket tomt
+## vad har jag lärt mig
+Repetition i mefia queries, hade till större delen glömt syntaxen som jag behövde.
+## vad skall jag göra nästa gång
+Bildbearbetning med homepage bilden, kanske även extraarbeteom jag får något föreslaget
+
 # Utvecklingsdagbok 2018 03 02
 
 ## vad har jag gjort
